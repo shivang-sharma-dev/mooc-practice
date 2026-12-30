@@ -1,0 +1,2 @@
+docker build -t backend-app .
+docker run -d --name backend-app -p 8080:8080 backend-app
